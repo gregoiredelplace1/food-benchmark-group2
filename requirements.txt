@@ -1,0 +1,15 @@
+# Tested with Python 3.12 on macOS (Apple Silicon), December 2026.
+torch
+torchvision
+transformers>=5.20
+accelerate
+peft>=0.21
+google-genai>=3.0
+sentence-transformers
+rapidfuzz
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+tqdm

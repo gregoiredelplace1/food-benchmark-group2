@@ -1,0 +1,5 @@
+method_id,method,val_ingr_f1,val_group_f1,val_weight_wmape,val_carb_mae,val_carb_bias,test_g2_ingr_f1,test_g2_group_f1,test_g2_weight_wmape,test_g2_carb_mae,test_g2_carb_bias,test_g2_weight_bias_g,test_g2_weight_mae_g,test_g2_hallucinated,test_g2_missed,test_g2_underest_share_pct
+1,Gemini 3.5 Flash-Lite alone (GEPA prompt),0.6047,0.7422,32.559,9.6513,-0.8262,0.611,0.7205,18.7891,18.3535,-12.4,1.2,40.3,247,81,83.8
+2,Gemini 3.8 Flash alone (GEPA prompt),0.6219,0.7545,28.4808,7.7622,0.722,0.6288,0.6986,14.9086,17.8301,-13.08,-9.2,32.0,203,83,86.7
+3,Gemini 3.8 Flash + Qwen ridge head (mean for weight and carbs),0.6219,0.7545,21.4836,6.3577,0.0733,0.6288,0.6986,21.5318,20.7788,-16.39,-15.2,46.2,203,83,89.4
+4,Routing: Qwen MLP head (cafeteria) + Flash-Lite GEPA (home); weight ridge head; carbs mean of heads and Flash-Lite,0.7788,0.8436,20.7104,6.4812,-0.5687,0.611,0.7205,32.8678,20.189,-15.45,-19.0,70.5,247,81,88.3

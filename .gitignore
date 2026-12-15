@@ -1,0 +1,19 @@
+# Course data: never commit (the class test photos are study data, for this course only)
+food_benchmark
+class_test
+
+# Model answers, frozen features, weights, submissions (large, or contain test-set predictions)
+cache/
+outputs/submissions/
+outputs/figures/
+*.npz
+*.pt
+*.safetensors
+*.log
+
+# Secrets and local environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/

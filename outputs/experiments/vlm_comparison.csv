@@ -1,0 +1,8 @@
+model,prompt,meal_score,ingr_f1,group_f1,weight_wmape,weight_bias_g,missed,invented,carbs_mae_usda_g,carbs_mae_direct_g,unreadable,seconds
+gemini-3.8-flash,gepa_it11,0.715,0.626,0.771,27.0,-5,324,259,11.7,9.2,0,1
+gemini-3.5-flash-lite,gepa_it11,0.703,0.611,0.764,29.4,-38,338,280,11.5,10.7,0,1
+gemini-3.8-flash,handwritten,0.674,0.55,0.727,24.7,-4,354,405,9.6,9.4,0,1
+gemini-4-hydrogen,handwritten,0.671,0.559,0.716,24.9,6,314,471,10.3,9.0,0,1
+gemini-3.5-flash-lite,handwritten,0.67,0.563,0.721,29.9,-35,347,351,11.8,10.6,0,1
+Qwen/Qwen3-VL-8B-Instruct,handwritten,0.588,0.524,0.675,37.3,25,364,345,14.2,19.4,0,1457
+Qwen/Qwen3-VL-8B-Instruct,gepa_it11,0.583,0.51,0.67,35.9,33,381,334,14.0,20.0,0,1395
